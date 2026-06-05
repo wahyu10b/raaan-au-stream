@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Panel Author</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="author" data-root="../../../">
+    <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app">
+    <header class="sub-header admin-header">
+      <a class="back-btn" href="../../../index.html"><i class="fa-solid fa-chevron-left"></i></a>
+      <h1>Panel Author</h1>
+      <button class="profile-btn small" id="authorProfileBtn"><i class="fa-regular fa-user"></i></button>
+    </header>
+    <section class="page-pad author-pad">
+      <div id="authorGrid" class="author-grid"></div>
+    </section>
+    <a class="round-fab" href="addnew.html"><i class="fa-solid fa-plus"></i></a>
+  </main>
+
+  <div class="modal hidden" id="authorProfileModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3>Profil Author</h3>
+        <button class="icon-btn ghost" data-close="authorProfileModal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="profile-editor">
+        <div class="avatar-edit" id="authorAvatarPreview">
+          <button class="avatar-pencil" data-img-target="authorAvatar"><i class="fa-solid fa-pencil"></i></button>
+        </div>
+        <div class="input-grid">
+          <label class="field"><span>Nama Author</span><input id="authorDisplayNameInput" class="input" /></label>
+          <label class="field"><span>Username</span><input id="authorUsernameReadonly" class="input" disabled /></label>
+        </div>
+      </div>
+      <button class="primary-wide" id="saveAuthorProfileBtn">Simpan Profil</button>
+      <button class="secondary-wide" id="logoutAuthorBtn">Logout</button>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="imageModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3>Gambar</h3>
+        <button class="icon-btn ghost" data-close="imageModal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="tabs image-tabs">
+        <button class="tab active" data-image-tab="link">Link Gambar</button>
+        <button class="tab" data-image-tab="file">Upload Galeri</button>
+      </div>
+      <div id="imageLinkPanel"><label class="field"><span>Link Gambar</span><input id="imageUrlInput" class="input" /></label></div>
+      <div id="imageFilePanel" class="hidden"><label class="file-box"><input type="file" id="imageFileInput" accept="image/*" /><i class="fa-solid fa-upload"></i><span>Upload dari Galeri</span></label></div>
+      <div class="image-preview" id="imagePreview">
+        <button class="image-full-btn" id="imageFullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+      </div>
+      <button class="primary-wide" id="saveImageBtn">Simpan</button>
+    </div>
+  </div>
+  <div class="modal fullscreen hidden" id="imageFullscreenModal">
+    <button class="icon-btn full-close" data-close="imageFullscreenModal"><i class="fa-solid fa-xmark"></i></button>
+    <img id="fullscreenImage" alt="fullscreen" />
+  </div>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pageauthor/author.js"></script>
+</body>
+</html>

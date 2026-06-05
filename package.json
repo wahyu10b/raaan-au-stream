@@ -1,0 +1,26 @@
+{
+  "name": "raaan-au",
+  "version": "1.0.0.0.14",
+  "private": true,
+  "description": "RAAAN AU static reader and author editor, prepared for Vercel/GitHub/Supabase with image compression and AES-GCM payload encryption.",
+  "scripts": {
+    "check:js": "node --check asset/scriprt/js/pagereader/reader.js && node --check asset/scriprt/js/pageauthor/author.js && node --check asset/scriprt/jspageauthor/author.js",
+    "check:html": "node scripts/check-static-paths.js",
+    "check": "npm run check:js && npm run check:html && npm run check:runtime && npm run check:services && npm run check:secrets",
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "check:runtime": "node scripts/check-runtime-bootstrap.js",
+    "check:secrets": "node scripts/check-no-secrets.js",
+    "check:services": "node --check src/services/crypto-aes-gcm.js && node --check src/services/image-compression.js && node --check src/services/supabase-storage-adapter.js"
+  },
+  "keywords": [
+    "au",
+    "reader",
+    "author",
+    "static-site",
+    "vercel",
+    "github",
+    "supabase-ready"
+  ],
+  "license": "UNLICENSED"
+}

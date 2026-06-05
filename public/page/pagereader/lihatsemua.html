@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Jelajah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="search" data-root="../../../">
+  <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app">
+    <header class="sub-header">
+      <a class="back-btn" href="../../../index.html"><i class="fa-solid fa-chevron-left"></i></a>
+      <h1 id="browseTitle">Jelajah</h1>
+    </header>
+    <div class="page-pad">
+      <div id="searchResult" class="reader-grid browse-grid"></div>
+    </div>
+    <nav class="bottom-nav"><a class="bottom-item " href="../../../index.html"><i class="fa-solid fa-house"></i><span>Beranda</span></a><a class="bottom-item active" href="../../../public/page/pagereader/lihatsemua.html"><i class="fa-regular fa-compass"></i><span>Jelajah</span></a><a class="bottom-item " href="../../../public/page/pagereader/favorit.html"><i class="fa-regular fa-star"></i><span>Favorit</span></a><a class="bottom-item " href="../../../public/page/pagereader/history.html"><i class="fa-regular fa-clock"></i><span>Riwayat</span></a><a class="bottom-item " href="../../../public/page/pageauthor/home.html"><i class="fa-regular fa-user"></i><span>Author</span></a></nav>
+  </main>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pagereader/reader.js"></script>
+</body>
+</html>

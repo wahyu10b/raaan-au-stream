@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="stream" data-root="../../../">
+  <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app" aria-label="Chat AU">
+    <section id="streamArea"></section>
+    <nav class="stream-nav">
+      <button class="nav-circle" id="prevSceneBtn"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="scene-count" id="sceneCounter">0/0</div>
+      <button class="nav-circle" id="nextSceneBtn"><i class="fa-solid fa-chevron-right"></i></button>
+    </nav>
+  </main>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pagereader/reader.js"></script>
+</body>
+</html>

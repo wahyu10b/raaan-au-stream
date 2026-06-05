@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Tambah AU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="input" data-root="../../../">
+    <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app">
+    <header class="sub-header admin-header">
+      <a class="back-btn" href="home.html"><i class="fa-solid fa-chevron-left"></i></a>
+      <h1>Tambah AU</h1>
+    </header>
+    <section class="page-pad">
+      <div class="cover-edit">
+        <div class="cover-large mini" id="inputCoverPreview"><div>AU</div><small>STREAM</small></div>
+        <button class="avatar-pencil cover-pencil" data-img-target="inputCover"><i class="fa-solid fa-pencil"></i></button>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-input-tab="paste">Tempel JSON</button>
+        <button class="tab" data-input-tab="file">File JSON</button>
+      </div>
+      <div id="pastePanel"><textarea class="script-input" id="pasteScriptInput" spellcheck="false"></textarea></div>
+      <div id="filePanel" class="hidden">
+        <label class="file-box"><input type="file" id="scriptFileInput" accept=".json,application/json" /><i class="fa-solid fa-file-arrow-up"></i><span id="scriptFileName">Pilih file JSON</span></label>
+      </div>
+      <button class="primary-wide" id="saveInputProjectBtn">Simpan</button>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="imageModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3>Gambar</h3>
+        <button class="icon-btn ghost" data-close="imageModal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="tabs image-tabs">
+        <button class="tab active" data-image-tab="link">Link Gambar</button>
+        <button class="tab" data-image-tab="file">Upload Galeri</button>
+      </div>
+      <div id="imageLinkPanel"><label class="field"><span>Link Gambar</span><input id="imageUrlInput" class="input" /></label></div>
+      <div id="imageFilePanel" class="hidden"><label class="file-box"><input type="file" id="imageFileInput" accept="image/*" /><i class="fa-solid fa-upload"></i><span>Upload dari Galeri</span></label></div>
+      <div class="image-preview" id="imagePreview">
+        <button class="image-full-btn" id="imageFullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+      </div>
+      <button class="primary-wide" id="saveImageBtn">Simpan</button>
+    </div>
+  </div>
+  <div class="modal fullscreen hidden" id="imageFullscreenModal">
+    <button class="icon-btn full-close" data-close="imageFullscreenModal"><i class="fa-solid fa-xmark"></i></button>
+    <img id="fullscreenImage" alt="fullscreen" />
+  </div>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pageauthor/author.js"></script>
+</body>
+</html>

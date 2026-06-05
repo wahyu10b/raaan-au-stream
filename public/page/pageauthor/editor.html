@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Editor AU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="workspace" data-root="../../../">
+    <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app">
+    <header class="sub-header admin-header">
+      <a class="back-btn" href="home.html"><i class="fa-solid fa-chevron-left"></i></a>
+      <h1 id="workspaceTitle">Project</h1>
+      <a class="profile-btn small" href="home.html"><i class="fa-regular fa-user"></i></a>
+    </header>
+    <section class="page-pad">
+      <div class="tabs">
+        <button class="tab active" data-workspace-tab="editor">Editor</button>
+        <button class="tab" data-workspace-tab="preview">Preview</button>
+      </div>
+
+      <div id="workspaceEditorPanel">
+        <div class="tabs scroll-tabs">
+          <button class="tab" data-editor-tab="metadata">Metadata AU</button>
+          <button class="tab active" data-editor-tab="characters">Karakter</button>
+          <button class="tab" data-editor-tab="scene">Scene</button>
+          <button class="tab" data-editor-tab="image">Media</button>
+          <button class="tab" data-editor-tab="script">Script</button>
+        </div>
+
+        <section class="panel hidden" id="metaEditor"></section>
+
+        <section class="panel" id="charactersEditor"></section>
+
+        <section class="panel hidden" id="sceneEditor">
+          <div class="tabs scroll-tabs">
+            <button class="tab active" data-scene-tab="tweet">Tweet</button>
+            <button class="tab" data-scene-tab="chat">Chat</button>
+            <button class="tab" data-scene-tab="group">Grup</button>
+            <button class="tab" data-scene-tab="reallife">Real Life</button>
+          </div>
+          <div id="sceneEditorContent"></div>
+        </section>
+
+        <section class="panel hidden" id="imageEditor">
+          <div class="tabs">
+            <button class="tab active" data-media-tab="image">Gambar</button>
+            <button class="tab" data-media-tab="audio">Audio</button>
+            <button class="tab" data-media-tab="call">Telepon</button>
+            <button class="tab" data-media-tab="videocall">Video Call</button>
+          </div>
+          <div id="sceneMediaContent"></div>
+        </section>
+
+        <section class="panel hidden" id="scriptEditorPanel">
+          <div class="tabs">
+            <button class="tab active" data-script-tab="editor">Editor Script</button>
+            <button class="tab" data-script-tab="import">Impor Gabungkan</button>
+          </div>
+          <div id="scriptEditorTab">
+            <div class="script-box">
+              <button class="script-save" id="saveScriptIcon"><i class="fa-solid fa-floppy-disk"></i></button>
+              <textarea id="fullScriptEditor" spellcheck="false"></textarea>
+            </div>
+          </div>
+          <div id="scriptImportTab" class="hidden">
+            <div class="tabs">
+              <button class="tab active" data-merge-tab="file">Dari File</button>
+              <button class="tab" data-merge-tab="input">Dari Input</button>
+            </div>
+            <div id="mergeFilePanel"><label class="file-box"><input type="file" id="mergeFileInput" accept=".json,application/json" /><i class="fa-solid fa-file-arrow-up"></i><span id="mergeFileName">Pilih file JSON</span></label></div>
+            <div id="mergeInputPanel" class="hidden"><textarea id="mergeTextInput" class="script-input short" spellcheck="false"></textarea></div>
+            <button class="primary-wide" id="mergeProjectBtn">Impor Gabungkan</button>
+          </div>
+        </section>
+      </div>
+
+      <div id="workspacePreviewPanel" class="hidden">
+        <div class="reader-grid" id="workspacePreviewGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="imageModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3>Gambar</h3>
+        <button class="icon-btn ghost" data-close="imageModal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="tabs image-tabs">
+        <button class="tab active" data-image-tab="link">Link Gambar</button>
+        <button class="tab" data-image-tab="file">Upload Galeri</button>
+      </div>
+      <div id="imageLinkPanel"><label class="field"><span>Link Gambar</span><input id="imageUrlInput" class="input" /></label></div>
+      <div id="imageFilePanel" class="hidden"><label class="file-box"><input type="file" id="imageFileInput" accept="image/*" /><i class="fa-solid fa-upload"></i><span>Upload dari Galeri</span></label></div>
+      <div class="image-preview" id="imagePreview">
+        <button class="image-full-btn" id="imageFullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+      </div>
+      <button class="primary-wide" id="saveImageBtn">Simpan</button>
+    </div>
+  </div>
+  <div class="modal fullscreen hidden" id="imageFullscreenModal">
+    <button class="icon-btn full-close" data-close="imageFullscreenModal"><i class="fa-solid fa-xmark"></i></button>
+    <img id="fullscreenImage" alt="fullscreen" />
+  </div>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pageauthor/author.js"></script>
+</body>
+</html>

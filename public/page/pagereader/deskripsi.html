@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Deskripsi AU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../../asset/scriprt/css/raaan.css" />
+</head>
+<body data-page="detail" data-root="../../../">
+  <div id="loadingScreen" class="loading-screen"><div><div class="loading-spinner"></div><div class="loading-label">Memuat AU</div></div></div>
+  <div id="toastLayer" class="toast-layer"></div>
+  <main class="app">
+    <header class="detail-top">
+      <a class="back-inline" href="../../../index.html"><i class="fa-solid fa-chevron-left"></i><span>Kembali</span></a>
+      <div class="detail-actions-top"><button class="favorite-inline" id="favoriteBtn"><i class="fa-regular fa-star"></i><span>Favorit</span></button><button class="comment-inline" type="button" aria-label="Komentar"><i class="fa-regular fa-comment-dots"></i></button></div>
+    </header>
+    <section class="story-detail">
+      <div class="detail-hero" id="detailHero">
+        <div class="detail-meta-card">
+          <div class="cover-large" id="detailCover"><div>AU</div><small>STREAM</small></div>
+          <div>
+            <div class="kicker"></div>
+            <h1 id="detailTitle"></h1>
+            <div class="detail-author" id="detailAuthor"></div>
+            <div class="detail-stats">
+              <div><i class="fa-regular fa-eye"></i><span id="detailViews">Pembaca AU</span></div>
+              <div><i class="fa-regular fa-clock"></i><span>Status berjalan</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="primary-wide" id="readNowBtn"><i class="fa-solid fa-play"></i><span>Mulai Baca</span></button>
+      <p id="detailDescription"></p>
+      <div class="detail-tags" id="detailTags"></div>
+      <h2 class="chapter-title" id="chapterTitle"></h2>
+      <div class="reader-search-row chapter-search-row">
+        <input id="chapterSearchInput" placeholder="Chapter ke berapa" inputmode="numeric" type="number" />
+        <button id="chapterSearchBtn" aria-label="Cari chapter"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button aria-label="Urutkan chapter"><i class="fa-regular fa-square-caret-down"></i></button>
+      </div>
+      <div class="chapter-list" id="chapterList"></div>
+    </section>
+  </main>
+  <script src="../../../asset/scriprt/js/platform/raaan-config.js"></script>
+  <script src="../../../asset/scriprt/js/platform/auth-lock.js"></script>
+  <script src="../../../asset/scriprt/js/pagereader/reader.js"></script>
+</body>
+</html>

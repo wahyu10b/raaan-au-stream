@@ -1,0 +1,40 @@
+{
+  "name": "RAAAN AU",
+  "version": "1.0.0.0.14",
+  "type": "static-web-app",
+  "entry": "index.html",
+  "storagePrefix": "raaan_au_",
+  "defaultAccounts": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "username": "raaan",
+      "password": "raaan123",
+      "role": "author"
+    },
+    {
+      "username": "author",
+      "password": "author123",
+      "role": "author"
+    }
+  ],
+  "plannedBackend": "Supabase, not implemented in this build",
+  "notes": "Targeted revision: cover resolver, reader library, detail layout, author metadata cover edit.",
+  "deploymentReady": {
+    "vercel": true,
+    "github": true,
+    "supabasePrepared": true,
+    "supabaseRuntimeEnabled": false
+  },
+  "qualityTarget": "10/10 functional static build, no bundled AU content",
+  "bundledProjects": 0,
+  "build": "runtime-bootstrap-fix",
+  "features": [
+    "aes-gcm-encryption",
+    "image-compression-50pct",
+    "supabase-secret-scan"
+  ]
+}
